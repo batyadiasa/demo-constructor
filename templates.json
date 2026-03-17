@@ -1,0 +1,939 @@
+[
+  {
+    "id": "w40-storage",
+    "width": 40,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "4 полки для хранения",
+    "descKz": "Сақтауға 4 сөре",
+    "elements": [
+      {
+        "id": "mig-shelf-w40-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w40-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w40-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w40-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      }
+    ],
+    "doorCount": 1,
+    "enabled": true,
+    "sortOrder": 0,
+    "createdAt": 1773550372884
+  },
+  {
+    "id": "w40-mixed",
+    "width": 40,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "2 полки, 1 ящик",
+    "descKz": "2 сөре, 1 тартпа",
+    "doorCount": 1,
+    "sortOrder": 1,
+    "elements": [
+      {
+        "id": "mig-shelf-w40-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w40-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-drawer-w40-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w40-hanging",
+    "width": 40,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 1 полка",
+    "descKz": "Ілгіш және 1 сөре",
+    "doorCount": 1,
+    "sortOrder": 2,
+    "elements": [
+      {
+        "id": "mig-shelf-w40-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-rail-w40-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w50-storage",
+    "width": 50,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "5 полок для хранения",
+    "descKz": "Сақтауға 5 сөре",
+    "doorCount": 1,
+    "sortOrder": 3,
+    "elements": [
+      {
+        "id": "mig-shelf-w50-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w50-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w50-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w50-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w50-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w50-mixed",
+    "width": 50,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "3 полки, 1 ящик, штанга",
+    "descKz": "3 сөре, 1 тартпа, ілгіш",
+    "doorCount": 1,
+    "sortOrder": 4,
+    "elements": [
+      {
+        "id": "mig-shelf-w50-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w50-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w50-mixed-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-drawer-w50-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w50-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w50-hanging",
+    "width": 50,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 2 полки",
+    "descKz": "Ілгіш және 2 сөре",
+    "doorCount": 1,
+    "sortOrder": 5,
+    "elements": [
+      {
+        "id": "mig-shelf-w50-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w50-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-rail-w50-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w60-storage",
+    "width": 60,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "6 полок для хранения",
+    "descKz": "Сақтауға 6 сөре",
+    "doorCount": 1,
+    "sortOrder": 6,
+    "elements": [
+      {
+        "id": "mig-shelf-w60-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w60-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w60-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w60-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w60-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w60-storage-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w60-mixed",
+    "width": 60,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "3 полки, 2 ящика, штанга",
+    "descKz": "3 сөре, 2 тартпа, ілгіш",
+    "doorCount": 1,
+    "sortOrder": 7,
+    "elements": [
+      {
+        "id": "mig-shelf-w60-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w60-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w60-mixed-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-drawer-w60-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.71,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w60-mixed-1",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w60-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w60-hanging",
+    "width": 60,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 3 полки",
+    "descKz": "Ілгіш және 3 сөре",
+    "doorCount": 1,
+    "sortOrder": 8,
+    "elements": [
+      {
+        "id": "mig-shelf-w60-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w60-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w60-hanging-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-rail-w60-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w70-storage",
+    "width": 70,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "6 полок, 2 створки",
+    "descKz": "6 сөре, 2 есік",
+    "doorCount": 2,
+    "sortOrder": 9,
+    "elements": [
+      {
+        "id": "mig-shelf-w70-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w70-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w70-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w70-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w70-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w70-storage-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w70-mixed",
+    "width": 70,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "2 полки, 2 ящика, штанга",
+    "descKz": "2 сөре, 2 тартпа, ілгіш",
+    "doorCount": 2,
+    "sortOrder": 10,
+    "elements": [
+      {
+        "id": "mig-shelf-w70-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w70-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-drawer-w70-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.71,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w70-mixed-1",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w70-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w70-hanging",
+    "width": 70,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 4 полки",
+    "descKz": "Ілгіш және 4 сөре",
+    "doorCount": 2,
+    "sortOrder": 11,
+    "elements": [
+      {
+        "id": "mig-shelf-w70-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w70-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w70-hanging-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w70-hanging-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-rail-w70-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w80-storage",
+    "width": 80,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "7 полок, 2 створки",
+    "descKz": "7 сөре, 2 есік",
+    "doorCount": 2,
+    "sortOrder": 12,
+    "elements": [
+      {
+        "id": "mig-shelf-w80-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w80-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w80-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w80-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w80-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w80-storage-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      },
+      {
+        "id": "mig-shelf-w80-storage-6",
+        "type": "shelf",
+        "y": 0.98
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w80-mixed",
+    "width": 80,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "3 полки, 2 ящика, штанга",
+    "descKz": "3 сөре, 2 тартпа, ілгіш",
+    "doorCount": 2,
+    "sortOrder": 13,
+    "elements": [
+      {
+        "id": "mig-shelf-w80-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w80-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w80-mixed-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-drawer-w80-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.71,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w80-mixed-1",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w80-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w80-hanging",
+    "width": 80,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 5 полок",
+    "descKz": "Ілгіш және 5 сөре",
+    "doorCount": 2,
+    "sortOrder": 14,
+    "elements": [
+      {
+        "id": "mig-shelf-w80-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w80-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w80-hanging-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w80-hanging-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w80-hanging-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-rail-w80-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w90-storage",
+    "width": 90,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "8 полок, 2 створки",
+    "descKz": "8 сөре, 2 есік",
+    "doorCount": 2,
+    "sortOrder": 15,
+    "elements": [
+      {
+        "id": "mig-shelf-w90-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w90-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w90-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w90-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w90-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w90-storage-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      },
+      {
+        "id": "mig-shelf-w90-storage-6",
+        "type": "shelf",
+        "y": 0.98
+      },
+      {
+        "id": "mig-shelf-w90-storage-7",
+        "type": "shelf",
+        "y": 1.09
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w90-mixed",
+    "width": 90,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "4 полки, 3 ящика, штанга",
+    "descKz": "4 сөре, 3 тартпа, ілгіш",
+    "doorCount": 2,
+    "sortOrder": 16,
+    "elements": [
+      {
+        "id": "mig-shelf-w90-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w90-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w90-mixed-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w90-mixed-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-drawer-w90-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.5650000000000001,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w90-mixed-1",
+        "type": "drawerBlock",
+        "y": 0.71,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w90-mixed-2",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w90-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w90-hanging",
+    "width": 90,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 6 полок",
+    "descKz": "Ілгіш және 6 сөре",
+    "doorCount": 2,
+    "sortOrder": 17,
+    "elements": [
+      {
+        "id": "mig-shelf-w90-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w90-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w90-hanging-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w90-hanging-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w90-hanging-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w90-hanging-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      },
+      {
+        "id": "mig-rail-w90-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w100-storage",
+    "width": 100,
+    "titleRu": "Полочный модуль",
+    "titleKz": "Сөрелі модуль",
+    "descRu": "8 полок, 2 створки",
+    "descKz": "8 сөре, 2 есік",
+    "doorCount": 2,
+    "sortOrder": 18,
+    "elements": [
+      {
+        "id": "mig-shelf-w100-storage-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w100-storage-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w100-storage-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w100-storage-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w100-storage-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w100-storage-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      },
+      {
+        "id": "mig-shelf-w100-storage-6",
+        "type": "shelf",
+        "y": 0.98
+      },
+      {
+        "id": "mig-shelf-w100-storage-7",
+        "type": "shelf",
+        "y": 1.09
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w100-mixed",
+    "width": 100,
+    "titleRu": "Смешанный",
+    "titleKz": "Аралас",
+    "descRu": "4 полки, 3 ящика, штанга",
+    "descKz": "4 сөре, 3 тартпа, ілгіш",
+    "doorCount": 2,
+    "sortOrder": 19,
+    "elements": [
+      {
+        "id": "mig-shelf-w100-mixed-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w100-mixed-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w100-mixed-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w100-mixed-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-drawer-w100-mixed-0",
+        "type": "drawerBlock",
+        "y": 0.5650000000000001,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w100-mixed-1",
+        "type": "drawerBlock",
+        "y": 0.71,
+        "height": 0.12
+      },
+      {
+        "id": "mig-drawer-w100-mixed-2",
+        "type": "drawerBlock",
+        "y": 0.855,
+        "height": 0.12
+      },
+      {
+        "id": "mig-rail-w100-mixed",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w100-hanging",
+    "width": 100,
+    "titleRu": "С вешалкой",
+    "titleKz": "Ілгішпен",
+    "descRu": "Штанга и 6 полок",
+    "descKz": "Ілгіш және 6 сөре",
+    "doorCount": 2,
+    "sortOrder": 20,
+    "elements": [
+      {
+        "id": "mig-shelf-w100-hanging-0",
+        "type": "shelf",
+        "y": 0.32
+      },
+      {
+        "id": "mig-shelf-w100-hanging-1",
+        "type": "shelf",
+        "y": 0.43
+      },
+      {
+        "id": "mig-shelf-w100-hanging-2",
+        "type": "shelf",
+        "y": 0.54
+      },
+      {
+        "id": "mig-shelf-w100-hanging-3",
+        "type": "shelf",
+        "y": 0.65
+      },
+      {
+        "id": "mig-shelf-w100-hanging-4",
+        "type": "shelf",
+        "y": 0.76
+      },
+      {
+        "id": "mig-shelf-w100-hanging-5",
+        "type": "shelf",
+        "y": 0.8700000000000001
+      },
+      {
+        "id": "mig-rail-w100-hanging",
+        "type": "hangingRail",
+        "y": 0.15
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": "w40-new-mmr9zrt2",
+    "width": 40,
+    "titleRu": "казанбасом",
+    "titleKz": "казанбасом",
+    "descRu": "казанбасом",
+    "descKz": "казанбасом",
+    "elements": [
+      {
+        "id": "el-1773550234065",
+        "type": "shelf",
+        "y": 0.4
+      },
+      {
+        "id": "el-1773550236412",
+        "type": "shelf",
+        "y": 0.5
+      },
+      {
+        "id": "el-1773550237921",
+        "type": "shelf",
+        "y": 0.3
+      },
+      {
+        "id": "el-1773550263043",
+        "type": "shelf",
+        "y": 0.2
+      },
+      {
+        "id": "el-1773550270577",
+        "type": "shelf",
+        "y": 0.1
+      },
+      {
+        "id": "el-1773550297562",
+        "type": "shelf",
+        "y": 0.6
+      },
+      {
+        "id": "el-1773550307221",
+        "type": "shelf",
+        "y": 0.7
+      },
+      {
+        "id": "el-1773550314534",
+        "type": "shelf",
+        "y": 0.8
+      }
+    ],
+    "doorCount": 1,
+    "enabled": true,
+    "sortOrder": 21,
+    "createdAt": 1773550193798
+  }
+]
